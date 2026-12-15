@@ -46,28 +46,6 @@
 | **Smart Categories**                | Automatically organize files by type for quick access                            |
 | **Storage Overview**                | View storage usage with visual progress indicators                               |
 
-### File Manager
-
-- Browse internal storage with a clean, intuitive interface
-- Open folders and navigate through the file system
-- View file details including size and modification date
-- Quick access to common file types through smart categories
-
-### Smart Categories
-
-- **Images**: JPEG, PNG, GIF, BMP, WebP, HEIC
-- **Videos**: MP4, MKV, AVI, MOV, WMV, FLV, WebM
-- **Music**: MP3, WAV, FLAC, AAC, OGG, M4A
-- **Documents**: PDF, DOC, DOCX, XLS, XLSX, PPT, PPTX, TXT, MD
-- **Archives**: ZIP, RAR, 7Z, TAR, GZ, BZ2
-- **APK**: Android application packages
-
-### Settings
-
-- Switch between multiple languages
-- Light, Dark, or System default theme
-- Toggle visibility of hidden files and folders
-
 ### Privacy & Security
 
 - Clear file organization for better privacy management
@@ -82,6 +60,7 @@
 | ----------- | ---------------------- |
 | Android OS | 8.0 (API 26) or higher |
 | ROOT (optional) | Device has been rooted and authorized |
+
 
 ---
 
